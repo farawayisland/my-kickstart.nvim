@@ -36,6 +36,8 @@ return {
     --- In normal and visual modes
     --- -- Toggle
     vim.keymap.set({ 'n', 'x' }, '<Leader>ptp', function() require('precognition').toggle() end, { desc = 'Toggle precognition.nvim' })
+    -- Disable precognition on startup
+    require('precognition').toggle()
   end,
 }
 
