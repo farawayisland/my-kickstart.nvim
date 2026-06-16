@@ -1,3 +1,4 @@
+-- ~/.config/nvims/kickstart/lua/kickstart/plugins/which-key.lua
 local function gh(repo) return 'https://github.com/' .. repo end
 
 -- Useful plugin to show you pending keybinds.
@@ -15,4 +16,4 @@ require('which-key').setup {
   },
 }
 
--- vim: ts=2 sts=2 sw=2 et
+-- vim: et sts=2 sw=2 ts=2

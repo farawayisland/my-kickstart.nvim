@@ -1,3 +1,4 @@
+-- ~/.config/nvims/kickstart/lua/kickstart/plugins/mini.lua
 local function gh(repo) return 'https://github.com/' .. repo end
 
 -- [[ mini.nvim ]]
@@ -49,4 +50,4 @@ statusline.section_location = function() return '%2l:%-2v' end
 -- ... and there is more!
 --  Check out: https://github.com/nvim-mini/mini.nvim
 
--- vim: ts=2 sts=2 sw=2 et
+-- vim: et sts=2 sw=2 ts=2

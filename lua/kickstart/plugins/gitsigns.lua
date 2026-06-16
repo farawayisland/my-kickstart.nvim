@@ -1,3 +1,4 @@
+-- ~/.config/nvims/kickstart/lua/kickstart/plugins/gitsigns.lua
 local function gh(repo) return 'https://github.com/' .. repo end
 
 -- Here is a more advanced configuration example that passes options to `gitsigns.nvim`
@@ -64,4 +65,4 @@ require('gitsigns').setup {
   end,
 }
 
--- vim: ts=2 sts=2 sw=2 et
+-- vim: et sts=2 sw=2 ts=2

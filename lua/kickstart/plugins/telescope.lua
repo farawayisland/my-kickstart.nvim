@@ -1,3 +1,4 @@
+-- ~/.config/nvims/kickstart/lua/kickstart/plugins/telescope.lua
 local function gh(repo) return 'https://github.com/' .. repo end
 
 -- [[ Fuzzy Finder (files, lsp, etc) ]]
@@ -129,4 +130,4 @@ vim.keymap.set(
 -- Shortcut for searching your Neovim configuration files
 vim.keymap.set('n', '<leader>sn', function() builtin.find_files { cwd = vim.fn.stdpath 'config', follow = true } end, { desc = '[S]earch [N]eovim files' })
 
--- vim: ts=2 sts=2 sw=2 et
+-- vim: et sts=2 sw=2 ts=2

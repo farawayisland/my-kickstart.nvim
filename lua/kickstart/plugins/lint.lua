@@ -1,5 +1,5 @@
+-- ~/.config/nvims/kickstart/lua/kickstart/plugins/lint.lua
 -- Linting
-
 vim.pack.add { 'https://github.com/mfussenegger/nvim-lint' }
 
 local lint = require 'lint'
@@ -51,3 +51,4 @@ vim.api.nvim_create_autocmd({ 'BufEnter', 'BufWritePost', 'InsertLeave' }, {
     if vim.bo.modifiable then lint.try_lint() end
   end,
 })
+-- vim: et sts=2 sw=2 ts=2

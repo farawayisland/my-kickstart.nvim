@@ -1,5 +1,11 @@
+-- ~/.config/nvims/kickstart/lua/kickstart/plugins/treesitter.lua
 local function gh(repo) return 'https://github.com/' .. repo end
-
+-- Nvim Treesitter configurations and abstraction layer
+-- https://github.com/nvim-treesitter/nvim-treesitter
+-- Show code context
+-- https://github.com/nvim-treesitter/nvim-treesitter-context
+-- Syntax aware text-objects, select, move, swap, and peek support
+-- https://github.com/nvim-treesitter/nvim-treesitter-textobjects
 -- [[ Configure Treesitter ]]
 --  Used to highlight, edit, and navigate code
 --
@@ -9,7 +15,63 @@ local function gh(repo) return 'https://github.com/' .. repo end
 vim.pack.add { { src = gh 'nvim-treesitter/nvim-treesitter', version = 'main' } }
 
 -- Ensure basic parsers are installed
-local parsers = { 'bash', 'c', 'diff', 'html', 'lua', 'luadoc', 'markdown', 'markdown_inline', 'query', 'vim', 'vimdoc' }
+local parsers = {
+        'ada',
+        'agda',
+        'asm',
+        'awk',
+        'bash',
+        'c',
+        'cmake',
+        'commonlisp',
+        'cpp',
+        'css',
+        'csv',
+        'diff',
+        'editorconfig',
+        'fish',
+        'fortran',
+        'git_config',
+        'git_rebase',
+        'gitattributes',
+        'gitcommit',
+        'gitignore',
+        'glsl',
+        'go',
+        'haskell',
+        'html',
+        'java',
+        'javadoc',
+        'javascript',
+        'json',
+        'kotlin',
+        'llvm',
+        'lua',
+        'luadoc',
+        'markdown',
+        'markdown_inline',
+        'nix',
+        'perl',
+        'php',
+        'php_only',
+        'phpdoc',
+        'powershell',
+        'python',
+        'query',
+        'r',
+        'ruby',
+        'rust',
+        'swift',
+        'toml',
+        'typescript',
+        'typst',
+        'vim',
+        'vimdoc',
+        'xml',
+        'yaml',
+        'zig',
+        'zsh',
+      }
 require('nvim-treesitter').install(parsers)
 
 ---@param buf integer
@@ -56,4 +118,7 @@ vim.api.nvim_create_autocmd('FileType', {
   end,
 })
 
--- vim: ts=2 sts=2 sw=2 et
+vim.pack.add { { src = gh 'nvim-treesitter/nvim-treesitter-context', version = 'main' } }
+vim.pack.add { { src = gh 'nvim-treesitter/nvim-treesitter-textobjects', version = 'main' } }
+
+-- vim: et sts=2 sw=2 ts=2

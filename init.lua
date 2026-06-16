@@ -1,5 +1,5 @@
---[[
-
+--[[ kickstart-modular.nvim
+~/.config/nvims/kickstart/init.lua
 =====================================================================
 ==================== READ THIS BEFORE CONTINUING ====================
 =====================================================================
@@ -87,8 +87,8 @@ P.S. You can delete this when you're done too. It's your config now! :)
 -- [[ Setting options ]]
 require 'options'
 
--- [[ Basic Keymaps ]]
-require 'keymaps'
+-- [[ Basic keymaps ]]
+require 'keymaps.basic'
 
 -- [[ Set up vim.pack ]]
 require 'pack'
@@ -96,5 +96,11 @@ require 'pack'
 -- [[ Configure and install plugins ]]
 require 'plugins'
 
+-- [[ Additional keymaps ]]
+require 'keymaps'
+
+-- [[ Autocommands ]]
+require 'autocommands'
+
 -- The line beneath this is called `modeline`. See `:help modeline`
--- vim: ts=2 sts=2 sw=2 et
+-- vim: et sts=2 sw=2 ts=2

@@ -1,3 +1,4 @@
+-- ~/.config/nvims/kickstart/lua/kickstart/plugins/lspconfig.lua
 local function gh(repo) return 'https://github.com/' .. repo end
 
 -- [[ LSP Configuration ]]
@@ -169,9 +170,9 @@ require('mason').setup {}
 --
 -- You can press `g?` for help in this menu.
 local ensure_installed = vim.tbl_keys(servers or {})
-vim.list_extend(ensure_installed, {
-  -- You can add other tools here that you want Mason to install
-})
+local non_ls_packages = require 'external-packages.non-ls'
+-- You can add to `external-packages/non-ls.lua` other tools that you want Mason to install
+vim.list_extend(ensure_installed, non_ls_packages)
 
 require('mason-tool-installer').setup { ensure_installed = ensure_installed }
 
@@ -180,4 +181,4 @@ for name, server in pairs(servers) do
   vim.lsp.enable(name)
 end
 
--- vim: ts=2 sts=2 sw=2 et
+-- vim: et sts=2 sw=2 ts=2

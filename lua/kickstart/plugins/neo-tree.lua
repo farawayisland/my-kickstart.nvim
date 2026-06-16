@@ -1,3 +1,4 @@
+-- ~/.config/nvims/kickstart/lua/kickstart/plugins/neo-tree.lua
 -- Neo-tree is a Neovim plugin to browse the file system
 -- https://github.com/nvim-neo-tree/neo-tree.nvim
 
@@ -18,3 +19,5 @@ require('neo-tree').setup {
     },
   },
 }
+
+-- vim: et sts=2 sw=2 ts=2

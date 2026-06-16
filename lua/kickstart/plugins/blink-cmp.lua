@@ -1,3 +1,4 @@
+-- ~/.config/nvims/kickstart/lua/kickstart/plugins/blink-cmp.lua
 local function gh(repo) return 'https://github.com/' .. repo end
 
 -- [[ Snippet Engine ]]
@@ -76,4 +77,4 @@ require('blink.cmp').setup {
   signature = { enabled = true },
 }
 
--- vim: ts=2 sts=2 sw=2 et
+-- vim: et sts=2 sw=2 ts=2

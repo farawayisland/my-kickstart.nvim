@@ -1,3 +1,4 @@
+-- ~/.config/nvims/kickstart/lua/kickstart/plugins/debug.lua
 -- debug.lua
 --
 -- Shows how to use the DAP plugin to debug your code.
@@ -93,3 +94,5 @@ require('dap-go').setup {
     detached = vim.fn.has 'win32' == 0,
   },
 }
+
+-- vim: et sts=2 sw=2 ts=2
